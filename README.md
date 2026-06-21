@@ -79,7 +79,7 @@ The XGBoost model was probed using VAE-generated variant perturbations across 5 
 
 - **ML:** XGBoost, scikit-learn, Bayesian optimization (scikit-optimize)
 - **Deep Learning:** PyTorch (VAE)
-- **LLM:** Groq API :: LLaMA-3.3-70b-versatile
+- **LLM:** Groq API : LLaMA-3.3-70b-versatile
 - **Data:** ClinVar VCF (GRCh38), 3.5M variants
 - **Platform:** Google Colab (T4 GPU)
 
